@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="50dp"
+    android:background="@color/offwhite"
+    tools:context=".MainActivity">
+
+    <Spinner
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:padding="8dp"
+        android:id="@+id/spinner"/>
+
+    <EditText
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:padding="8dp"
+        android:hint="Digite sua idade:"
+        android:id="@+id/editTesteIdade"
+        android:inputType="number"
+        android:textSize="18dp"
+        android:textColor="@color/rosa_claro"
+        android:maxLength="3"
+        android:digits="0123456789"/>
+    <Button
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:text="Calcular"
+        app:backgroundTint="@color/rosa"
+        android:id="@+id/btnCalcular"
+        android:fontFamily="@font/weight"
+        android:textSize="22dp"
+        android:padding="5dp"
+        app:icon="@drawable/outline_calculate_24"
+        app:iconGravity="textStart"
+        app:iconSize="28dp"/>
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:id="@+id/textviewResultado"
+        android:gravity="center_horizontal"
+        tools:text="Resultado:"
+        android:textSize="22sp"
+        android:layout_marginTop="10dp"
+        android:fontFamily="@font/weight"
+        android:textColor="@color/rosa_escuro"
+        android:backgroundTint="@color/white"/>
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:id="@+id/nome"
+        android:gravity="center_horizontal"
+        android:text="Amanda Carvalho Filgueiras"
+        android:textColor="@color/rosa_escuro"
+        android:textSize="20sp"
+        android:layout_marginTop="10dp"
+        android:fontFamily="@font/gelembung"/>
+
+</LinearLayout>
